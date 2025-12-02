@@ -9,6 +9,10 @@
 
 📣 **A minimal and strongly typed event emitter** with no dependencies — just ~500 bytes gzipped!
 
+> **This library reuses and extracts parts of the core implementation from**
+> [`mini-i18n`](https://www.npmjs.com/package/mini-i18n).
+> The original logic was refined and optimized for a standalone event emitter.
+
 ## ✨ Features
 
 - ✅ Type-safe event definitions
